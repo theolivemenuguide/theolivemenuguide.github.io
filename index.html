@@ -16,6 +16,11 @@
   ul { padding-left: 22px; }
   li { margin-bottom: 6px; }
   .note { background: #f1ecdd; border-left: 4px solid #b88a4a; padding: 12px 16px; font-size: 0.95rem; margin-top: 36px; }
+  figure { margin: 22px 0; }
+  figure img { width: 100%; height: auto; border-radius: 10px; display: block; }
+  figcaption { font-size: 0.9rem; color: #6b7256; font-style: italic; margin-top: 6px; text-align: center; }
+  .gallery { display: grid; grid-template-columns: 1fr; gap: 8px; }
+  @media (min-width: 640px) { .gallery { grid-template-columns: 1fr 1fr; } }
   footer { margin-top: 44px; font-size: 0.9rem; color: #777; text-align: center; }
 </style>
 </head>
@@ -27,6 +32,11 @@
   </header>
 
   <p>Choosing what to order at Olive Garden is easier when you can see the whole menu first — what is in each dish, what it costs, and how the calories stack up. <a href="https://theolivemenuguide.com/">The Olive Menu Guide</a> is an independent food and dining resource that does exactly that: a complete, regularly updated guide to the Olive Garden menu with prices, nutrition details and honest notes on the dishes people actually order.</p>
+
+  <figure>
+    <img src="images/chicken-alfredo.jpg" alt="Chicken Alfredo — fettuccine in creamy parmesan sauce topped with sliced grilled chicken">
+    <figcaption>Chicken Alfredo, the most-ordered pasta on the menu — full price and calorie details are in the main guide.</figcaption>
+  </figure>
 
   <h2>Most-loved dishes we cover</h2>
   <ul>
@@ -45,6 +55,21 @@
     <li>Copycat recipes for home cooks who want to recreate a favourite dish in their own kitchen.</li>
     <li>Coupons, meal-planning help and location guides for diners across the United States.</li>
   </ul>
+
+  <div class="gallery">
+    <figure>
+      <img src="images/five-cheese-ziti.jpg" alt="Five Cheese Ziti al Forno — baked ziti in tomato sauce under melted cheeses">
+      <figcaption>Five Cheese Ziti al Forno, baked until the cheese turns golden.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/herb-grilled-salmon.jpg" alt="Herb-Grilled Salmon with garlic-herb butter and green vegetables">
+      <figcaption>Herb-Grilled Salmon with garlic-herb butter — a lighter favourite.</figcaption>
+    </figure>
+  </div>
+
+  <h2>About The Olive Menu Guide</h2>
+  <p>The Olive Menu Guide was built for a simple reason: restaurant menus change, prices creep up, and nutrition information is usually scattered across PDFs and hard-to-read pages. This project brings it together in one place — every category of the Olive Garden menu, with the prices, calories and dish details diners search for before they visit, order takeout or recreate a dish at home.</p>
+  <p>It is written for diners all across the United States, and it is kept independent on purpose: honest notes, no sponsored rankings, and copycat recipes clearly labelled as home recreations rather than official restaurant recipes. You can read the full story on the <a href="https://theolivemenuguide.com/about-us/">About page of The Olive Menu Guide</a>.</p>
 
   <p>Start with the complete guide here: <a href="https://theolivemenuguide.com/">Olive Garden Menu With Prices — The Olive Menu Guide</a>, or read more <a href="https://theolivemenuguide.com/about-us/">about this project</a>.</p>
 
